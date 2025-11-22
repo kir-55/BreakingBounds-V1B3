@@ -1,0 +1,19 @@
+    <% if (typeof showHeader !== 'undefined' && showHeader) { %>
+    </div>
+    <% } %>
+    
+    <% if (typeof scripts !== 'undefined' && Array.isArray(scripts)) { %>
+        <% scripts.forEach(function(script) { %>
+            <script src="<%= script %>"></script>
+        <% }); %>
+    <% } %>
+    
+    <!-- Scroll Animations -->
+    <script src="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/js/scroll-animations.js"></script>
+    
+    <% if (typeof additionalScripts !== 'undefined') { %>
+        <%- additionalScripts %>
+    <% } %>
+</body>
+</html>
+

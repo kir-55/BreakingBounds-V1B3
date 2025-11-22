@@ -1,0 +1,72 @@
+<%- include('partials/header', { title: 'BreakingBounds - Ustawienia', showHeader: false }) %>
+    <div class="container-fluid">
+        <div class="header-section">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/images/logo_clean.svg" alt="BreakingBounds Logo" style="width: 35px; height: 35px;">
+                    <span>Ustawienia</span>
+                </div>
+                <a href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/dashboard" class="btn btn-outline-light btn-sm header-back-btn">← Powrót</a>
+            </div>
+        </div>
+
+        <div class="settings-card fade-in-up">
+            <form id="settingsForm">
+                <div class="mb-3">
+                    <label class="form-label">Imię</label>
+                    <input type="text" class="form-control" name="name" id="nameInput" required>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Wiek</label>
+                        <input type="number" class="form-control" name="age" id="ageInput" min="1" max="120">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Płeć</label>
+                        <select class="form-select" name="gender" id="genderSelect">
+                            <option value="">Wybierz...</option>
+                            <option value="Male">Mężczyzna</option>
+                            <option value="Female">Kobieta</option>
+                            <option value="Other">Inna</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Kategorie zadań</label>
+                    <div id="categoriesContainer"></div>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Poziom trudności zadań</label>
+                    <select class="form-select" name="difficultyPreference" id="difficultySelect">
+                        <option value="auto">Automatyczny</option>
+                        <option value="1">Łatwy</option>
+                        <option value="2">Średni</option>
+                        <option value="3">Trudny</option>
+                    </select>
+                    <small class="form-text text-muted">
+                        <strong>Automatyczny:</strong> Łatwy (0-29 zadań) → Średni (30-89) → Trudny (90+)
+                    </small>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Zapisz zmiany</button>
+            </form>
+        </div>
+    </div>
+    
+    <footer style="text-align: center; padding: 30px 20px; color: white; font-size: 0.9rem; margin-top: 40px;">
+        <p class="mb-1">© 2025 BreakingBounds</p>
+        <p class="mb-0">
+            <a href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/about" style="color: white; text-decoration: none; opacity: 0.9;">O projekcie</a>
+        </p>
+    </footer>
+
+<%- include('partials/footer', { 
+    scripts: [
+        (typeof basePath !== 'undefined' ? basePath : '/nolimits') + '/js/notifications.js',
+        (typeof basePath !== 'undefined' ? basePath : '/nolimits') + '/js/settings.js'
+    ]
+}) %>
+

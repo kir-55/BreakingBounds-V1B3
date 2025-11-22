@@ -1,0 +1,47 @@
+<%- include('partials/header', { title: 'BreakingBounds - Statystyki', showHeader: false }) %>
+    <div class="container-fluid">
+        <div class="header-section">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/images/logo_clean.svg" alt="BreakingBounds Logo" style="width: 35px; height: 35px;">
+                    <span>Statystyki</span>
+                </div>
+                <a href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/dashboard" class="btn btn-outline-light btn-sm header-back-btn">← Powrót</a>
+            </div>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-card fade-in-up">
+                <h4>Zadania w tym tygodniu</h4>
+                <div class="stat-number" id="weeklyCount">0</div>
+            </div>
+
+            <div class="stat-card fade-in-up">
+                <h4>Najtrudniejsze zadanie</h4>
+                <div id="hardestTask">
+                    <p class="text-muted">Ładowanie...</p>
+                </div>
+            </div>
+
+            <div class="stat-card fade-in-up">
+                <h4>Trend poziomu</h4>
+                <div id="levelTrend">
+                    <p class="text-muted">Ładowanie...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer style="text-align: center; padding: 30px 20px; color: white; font-size: 0.9rem; margin-top: 40px;">
+        <p class="mb-1">© 2025 BreakingBounds</p>
+        <p class="mb-0">
+            <a href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/about" style="color: white; text-decoration: none; opacity: 0.9;">O projekcie</a>
+        </p>
+    </footer>
+
+<%- include('partials/footer', { 
+    scripts: [
+        (typeof basePath !== 'undefined' ? basePath : '/nolimits') + '/js/statistics.js'
+    ]
+}) %>
+

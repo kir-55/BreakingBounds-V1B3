@@ -1,0 +1,85 @@
+<%- include('partials/header', { title: 'BreakingBounds - Znajomi', showHeader: false }) %>
+    <div class="container-fluid">
+        <div class="header-section">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/images/logo_clean.svg" alt="BreakingBounds Logo" style="width: 53px; height: 53px;">
+                    <span>Znajomi</span>
+                </div>
+                <a href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/dashboard" class="btn btn-outline-light btn-sm header-back-btn">← Powrót</a>
+            </div>
+        </div>
+
+        <!-- Invite Section -->
+        <div class="settings-card mb-4 fade-in-up">
+            <h3 class="mb-3">Zaproszenie do znajomych</h3>
+            <p class="text-muted mb-3">Udostępnij ten link znajomym, aby ich dodać:</p>
+            <div class="invite-container">
+                <div class="invite-qr-wrapper">
+                    <div id="qrCodeContainer" class="qr-code-container"></div>
+                </div>
+                <div class="invite-link-wrapper">
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" id="inviteLinkInput" readonly>
+                        <button class="btn btn-primary" type="button" id="copyInviteBtn">
+                            <i class="bi bi-clipboard"></i> Kopiuj link
+                        </button>
+                    </div>
+                    <small class="text-muted">Gdy ktoś użyje tego linku, automatycznie staniecie się znajomymi.</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Friends List -->
+        <div class="settings-card fade-in-up">
+            <h3 class="mb-3">Moi znajomi</h3>
+            <div id="friendsList" class="friends-list">
+                <div class="text-center p-3">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Ładowanie...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal for creating task for friend -->
+        <div class="modal fade" id="createTaskModal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Utwórz zadanie dla <span id="friendNameModal"></span></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="createTaskForm">
+                            <input type="hidden" id="friendIdInput" name="friendId">
+                            <div class="mb-3">
+                                <label class="form-label">Kategoria</label>
+                                <select class="form-select" id="categorySelect" name="categoryId" required>
+                                    <option value="">Wybierz kategorię...</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Tytuł zadania</label>
+                                <input type="text" class="form-control" id="taskTitleInput" name="taskTitle" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Opis zadania (opcjonalnie)</label>
+                                <textarea class="form-control" id="taskDescriptionInput" name="taskDescription" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Utwórz zadanie</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<%- include('partials/footer', { 
+    scripts: [
+        'https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js',
+        (typeof basePath !== 'undefined' ? basePath : '/nolimits') + '/js/notifications.js',
+        (typeof basePath !== 'undefined' ? basePath : '/nolimits') + '/js/friendship.js'
+    ]
+}) %>
+

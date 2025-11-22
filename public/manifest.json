@@ -1,0 +1,35 @@
+{
+    "name": "BreakingBounds",
+    "short_name": "BreakingBounds",
+    "start_url": "/",
+    "id": "/nolimits",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
+    "icons": [
+        {
+            "src": "/nolimits/images/favicon.png",
+            "type": "image/png",
+            "sizes": "128x128"
+        },
+        {
+            "src": "/nolimits/images/favicon_192.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "/nolimits/images/screen_narrow_1290_2796.png",
+            "type": "image/png",
+            "sizes": "1290x2796",
+            "form_factor": "narrow"
+        },
+        {
+            "src": "/nolimits/images/screen_wide_2560_1440.png",
+            "type": "image/png",
+            "sizes": "2560x1440",
+            "form_factor": "wide"
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+/**
+ * Scroll Animations - Simple and Minimalistic
+ * 
+ * Usage:
+ * Add class 'fade-in' or 'fade-in-up' to any element you want to animate
+ * Example: <div class="fade-in-up">Content</div>
+ * 
+ * Classes:
+ * - fade-in: Simple fade in effect
+ * - fade-in-up: Fade in with upward movement
+ */
+
+/* Base animation classes - hidden by default */
+.fade-in,
+.fade-in-up {
+    opacity: 0;
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+    will-change: opacity, transform;
+}
+
+/* Fade in animation - simple opacity transition */
+.fade-in {
+    transform: none;
+}
+
+/* Fade in from bottom animation - subtle upward movement */
+.fade-in-up {
+    transform: translateY(20px);
+}
+
+/* Active state - when element is in view */
+.fade-in.animate,
+.fade-in-up.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Respect user preferences for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .fade-in,
+    .fade-in-up {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* Mobile optimization - slightly faster animations on mobile */
+@media (max-width: 768px) {
+    .fade-in,
+    .fade-in-up {
+        transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+    }
+}
+

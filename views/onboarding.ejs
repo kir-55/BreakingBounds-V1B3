@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BreakingBounds - Rejestracja</title>
+    <link rel="icon" type="image/x-icon" href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/images/favicon.ico">
+    <link rel="icon" type="image/png" href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/images/favicon.png">
+    <link rel="manifest" href="/nolimits/manifest.json">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Montserrat', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #E9C8FD 0%, #D58DFF 50%, #B43BFF 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .onboarding-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            margin: 20px auto;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .logo img {
+            width: 50px;
+            height: 50px;
+        }
+        .logo-text {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #B43BFF;
+        }
+        .form-label {
+            font-weight: 600;
+            color: #333;
+            margin-top: 15px;
+        }
+        .form-control, .form-select {
+            border-radius: 10px;
+            border: 2px solid #E9C8FD;
+            padding: 10px;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: #B43BFF;
+            box-shadow: 0 0 0 0.2rem rgba(180, 59, 255, 0.25);
+        }
+        .category-checkbox {
+            margin: 10px 0;
+            padding: 15px;
+            border: 2px solid #E9C8FD;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .category-checkbox:hover {
+            border-color: #B43BFF;
+            background: #F8F9FA;
+        }
+        .category-checkbox input[type="checkbox"] {
+            margin-right: 10px;
+        }
+        .btn-primary {
+            background: #B43BFF;
+            border: none;
+            padding: 12px 40px;
+            font-weight: 600;
+            border-radius: 25px;
+            width: 100%;
+            margin-top: 20px;
+        }
+        .btn-primary:hover {
+            background: #B43BFF;
+        }
+        .btn-primary:disabled {
+            background: #D58DFF;
+        }
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            .onboarding-card {
+                padding: 25px 20px;
+                margin: 10px auto;
+            }
+            .logo {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .logo img {
+                width: 45px;
+                height: 45px;
+            }
+            .logo-text {
+                font-size: 1.6rem;
+                text-align: center;
+            }
+        }
+        @media (max-width: 360px) {
+            .onboarding-card {
+                padding: 20px 15px;
+            }
+            .logo-text {
+                font-size: 1.3rem;
+            }
+            .logo img {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="onboarding-card fade-in-up">
+        <div class="logo">
+            <img src="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/images/logo.svg" alt="BreakingBounds Logo">
+            <span class="logo-text">BreakingBounds</span>
+        </div>
+        <h4 class="text-center mb-4">Witaj! Zacznijmy od podstaw</h4>
+        
+        <form id="onboardingForm">
+            <div class="mb-3">
+                <label class="form-label">Imię *</label>
+                <input type="text" class="form-control" name="name" required>
+            </div>
+            
+            <div class="mb-3">
+                <label class="form-label">Email *</label>
+                <input type="email" class="form-control" name="email" required autocomplete="email">
+            </div>
+            
+            <div class="mb-3">
+                <label class="form-label">Hasło *</label>
+                <input type="password" class="form-control" name="password" required autocomplete="new-password" minlength="6">
+                <small class="form-text text-muted">Minimum 6 znaków</small>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Wiek (opcjonalnie)</label>
+                    <input type="number" class="form-control" name="age" min="1" max="120">
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Płeć (opcjonalnie)</label>
+                    <select class="form-select" name="gender">
+                        <option value="">Wybierz...</option>
+                        <option value="Male">Mężczyzna</option>
+                        <option value="Female">Kobieta</option>
+                        <option value="Other">Inna</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="mb-3">
+                <label class="form-label">Wybierz kategorie zadań *</label>
+                <div id="categoriesContainer"></div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" id="submitBtn">Rozpocznij swoją podróż</button>
+        </form>
+    </div>
+
+    <script>
+        window.BASE_PATH = '<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>';
+        
+        // Load categories
+        async function loadCategories() {
+            try {
+                const container = document.getElementById('categoriesContainer');
+                if (!container) {
+                    console.error('categoriesContainer not found');
+                    return;
+                }
+                
+                container.innerHTML = '<div class="text-center p-3"><div class="spinner-border text-primary" role="status"><span class="visually-hidden">Ładowanie kategorii...</span></div></div>';
+                
+                const res = await fetch(`${window.BASE_PATH}/api/users/categories`);
+                
+                if (!res.ok) {
+                    throw new Error(`HTTP error! status: ${res.status}`);
+                }
+                
+                const categories = await res.json();
+                
+                if (!categories || !Array.isArray(categories)) {
+                    throw new Error('Invalid categories data format');
+                }
+                
+                if (categories.length === 0) {
+                    container.innerHTML = '<p class="text-danger">Nie znaleziono kategorii. Skontaktuj się z administratorem.</p>';
+                    return;
+                }
+                
+                container.innerHTML = '';
+                categories.forEach(cat => {
+                    const div = document.createElement('div');
+                    div.className = 'category-checkbox';
+                    div.innerHTML = `
+                        <input type="checkbox" name="categoryIds" value="${cat.id}" id="cat${cat.id}">
+                        <label for="cat${cat.id}"><strong>${cat.name}</strong><br><small>${cat.description || ''}</small></label>
+                    `;
+                    container.appendChild(div);
+                });
+                
+                console.log(`Loaded ${categories.length} categories`);
+            } catch (error) {
+                console.error('Error loading categories:', error);
+                const container = document.getElementById('categoriesContainer');
+                if (container) {
+                    container.innerHTML = `<p class="text-danger">Błąd ładowania kategorii: ${error.message}. Odśwież stronę.</p>`;
+                }
+            }
+        }
+        
+        loadCategories();
+
+        document.getElementById('onboardingForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                password: formData.get('password'),
+                age: formData.get('age') ? parseInt(formData.get('age')) : null,
+                gender: formData.get('gender') || null,
+                categoryIds: Array.from(document.querySelectorAll('input[name="categoryIds"]:checked')).map(cb => parseInt(cb.value))
+            };
+
+            if (data.categoryIds.length === 0) {
+                alert('Wybierz przynajmniej jedną kategorię!');
+                return;
+            }
+
+            const btn = document.getElementById('submitBtn');
+            btn.disabled = true;
+            btn.textContent = 'Tworzenie konta...';
+
+            try {
+                const res = await fetch(`${window.BASE_PATH}/api/users/create`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                const result = await res.json();
+                if (result.success) {
+                    window.location.href = `${window.BASE_PATH}/dashboard`;
+                } else {
+                    alert('Błąd: ' + (result.error || 'Nie udało się utworzyć konta'));
+                    btn.disabled = false;
+                    btn.textContent = 'Rozpocznij swoją podróż';
+                }
+            } catch (error) {
+                alert('Błąd: ' + error.message);
+                btn.disabled = false;
+                btn.textContent = 'Start Your Journey';
+            }
+        });
+    </script>
+    
+    <footer style="text-align: center; padding: 30px 20px; color: white; font-size: 0.9rem; margin-top: auto;">
+        <p class="mb-1">© 2025 BreakingBounds</p>
+        <p class="mb-0">
+            <a href="<%= typeof basePath !== 'undefined' ? basePath : '/nolimits' %>/about" style="color: white; text-decoration: none; opacity: 0.9;">O projekcie</a>
+        </p>
+    </footer>
+</body>
+</html>
+

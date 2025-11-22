@@ -1,0 +1,1287 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Interakcje społeczne",
+      "description": "Zadania rozwijające umiejętności społeczne"
+    },
+    {
+      "id": 2,
+      "name": "Zdrowie i sport",
+      "description": "Zadania związane ze zdrowiem i aktywnością fizyczną"
+    },
+    {
+      "id": 3,
+      "name": "Edukacja i nauka",
+      "description": "Zadania edukacyjne i rozwojowe"
+    },
+    {
+      "id": 4,
+      "name": "Praca",
+      "description": "Zadania związane z rozwojem zawodowym"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Nawiąż rozmowę z nieznajomą osobą",
+      "description": "Rozpocznij krótką rozmowę z kimś, kogo nie znasz",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zadzwoń do przyjaciela",
+      "description": "Skontaktuj się z przyjacielem, z którym dawno nie rozmawiałeś",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Dołącz do grupy dyskusyjnej",
+      "description": "Znajdź i dołącz do grupy o tematyce, która Cię interesuje",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zorganizuj spotkanie",
+      "description": "Zaproś znajomych na wspólne spotkanie",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Wyraź wdzięczność",
+      "description": "Podziękuj komuś za coś, co dla Ciebie zrobił",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Podejmij inicjatywę w grupie",
+      "description": "Zaproponuj coś w grupie znajomych lub współpracowników",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "30 minut spaceru",
+      "description": "Wyjdź na 30-minutowy spacer",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "10 minut ćwiczeń",
+      "description": "Wykonaj 10 minut prostych ćwiczeń",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Pij 2 litry wody",
+      "description": "Upewnij się, że wypiłeś dzisiaj 2 litry wody",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Medytacja 10 min",
+      "description": "Poświęć 10 minut na medytację",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Bieg 20 minut",
+      "description": "Wyjdź na 20-minutowy bieg",
+      "difficulty": 2,
+      "ageMin": 12,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Trening siłowy",
+      "description": "Wykonaj trening siłowy (30-45 min)",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Zdrowy posiłek",
+      "description": "Przygotuj i zjedz zdrowy, zbilansowany posiłek",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przeczytaj 20 stron książki",
+      "description": "Przeczytaj minimum 20 stron książki",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Obejrzyj wykład online",
+      "description": "Obejrzyj wykład edukacyjny online (min. 30 min)",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Naucz się 10 nowych słówek",
+      "description": "Zapamiętaj 10 nowych słówek w języku obcym",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Rozwiąż zadanie logiczne",
+      "description": "Rozwiąż jedno zadanie logiczne lub matematyczne",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Zapisz się na kurs online",
+      "description": "Znajdź i zapisz się na darmowy kurs online",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przeczytaj artykuł naukowy",
+      "description": "Przeczytaj artykuł naukowy z dziedziny, która Cię interesuje",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaktualizuj CV",
+      "description": "Zaktualizuj swoje CV o najnowsze osiągnięcia",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zrób listę celów zawodowych",
+      "description": "Zapisz swoje cele zawodowe na najbliższe 3 miesiące",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Skonfiguruj LinkedIn",
+      "description": "Zaktualizuj lub utwórz profil LinkedIn",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zrób networking",
+      "description": "Skontaktuj się z 3 osobami z branży",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Naucz się nowej umiejętności zawodowej",
+      "description": "Poświęć godzinę na naukę nowej umiejętności",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zorganizuj biurko",
+      "description": "Posprzątaj i zorganizuj swoje miejsce pracy",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Przywitaj się z 5 osobami",
+      "description": "Przywitaj się dzisiaj z 5 różnymi osobami",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Napisz wiadomość do rodziny",
+      "description": "Wyślij wiadomość do członka rodziny, z którym dawno nie rozmawiałeś",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Pochwal kogoś",
+      "description": "Pochwal kogoś za coś, co zrobił dobrze",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zapytaj kogoś o dzień",
+      "description": "Zapytaj kogoś, jak minął mu dzień i wysłuchaj odpowiedzi",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Pomóż komuś",
+      "description": "Zaoferuj pomoc komuś, kto jej potrzebuje",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zaproponuj wspólne wyjście",
+      "description": "Zaproponuj znajomemu wspólne wyjście lub aktywność",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Przedstaw się nowej osobie",
+      "description": "Przedstaw się komuś, kogo nie znasz i nawiąż krótką rozmowę",
+      "difficulty": 2,
+      "ageMin": 12,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zapytaj o opinię",
+      "description": "Zapytaj kogoś o jego opinię na jakiś temat i wysłuchaj uważnie",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Podziel się historią",
+      "description": "Podziel się z kimś ciekawą historią z Twojego życia",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zorganizuj małe wydarzenie",
+      "description": "Zorganizuj małe spotkanie lub wydarzenie dla znajomych",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Dołącz do wydarzenia społecznego",
+      "description": "Znajdź i weź udział w wydarzeniu społecznym w Twojej okolicy",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zaproponuj pomoc w projekcie",
+      "description": "Zaoferuj pomoc w projekcie lub inicjatywie",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Przeproś kogoś",
+      "description": "Przeproś kogoś, jeśli zrobiłeś coś, co mogło go urazić",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Wyraź swoje zdanie",
+      "description": "Wyraź swoje zdanie w dyskusji grupowej",
+      "difficulty": 2,
+      "ageMin": 14,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zaproponuj rozwiązanie problemu",
+      "description": "Zaproponuj rozwiązanie problemu w grupie lub zespole",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Przewodnicz spotkaniu",
+      "description": "Zaproponuj i poprowadź spotkanie w grupie",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zorganizuj wydarzenie publiczne",
+      "description": "Zorganizuj wydarzenie publiczne lub społeczne",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Przemawiaj publicznie",
+      "description": "Wyraź swoje zdanie przed grupą ludzi (min. 5 osób)",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Rozwiąż konflikt",
+      "description": "Pomóż rozwiązać konflikt między dwiema osobami",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zaproponuj zmianę w grupie",
+      "description": "Zaproponuj i przedstaw konkretną zmianę w grupie lub organizacji",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Mentoruj kogoś",
+      "description": "Zaoferuj pomoc i wsparcie komuś, kto tego potrzebuje",
+      "difficulty": 3,
+      "ageMin": 20,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 1,
+      "title": "Zorganizuj zbiórkę",
+      "description": "Zorganizuj zbiórkę lub akcję charytatywną",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Wstań wcześnie",
+      "description": "Wstań o godzinę wcześniej niż zwykle",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Zjedz śniadanie",
+      "description": "Zjedz zdrowe, pełnowartościowe śniadanie",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Zjedz 5 porcji warzyw i owoców",
+      "description": "Upewnij się, że zjadłeś dzisiaj 5 porcji warzyw i owoców",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Przejdź 5000 kroków",
+      "description": "Przejdź minimum 5000 kroków dzisiaj",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Rozciągnij się",
+      "description": "Wykonaj 10 minut rozciągania",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Wyjdź na świeże powietrze",
+      "description": "Spędź minimum 20 minut na świeżym powietrzu",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Ogranicz cukier",
+      "description": "Unikaj słodzonych napojów i słodyczy przez cały dzień",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Zjedz bez ekranu",
+      "description": "Zjedz przynajmniej jeden posiłek bez telefonu lub telewizora",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Połóż się spać o czasie",
+      "description": "Połóż się spać o rozsądnej godzinie (przed północą)",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Wykonaj 20 pompek",
+      "description": "Wykonaj 20 pompek (możesz podzielić na serie)",
+      "difficulty": 2,
+      "ageMin": 12,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Przejdź 10 000 kroków",
+      "description": "Przejdź minimum 10 000 kroków dzisiaj",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Joga 20 minut",
+      "description": "Wykonaj sesję jogi trwającą minimum 20 minut",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Pływanie 30 minut",
+      "description": "Spędź 30 minut na pływaniu",
+      "difficulty": 2,
+      "ageMin": 8,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Rower 45 minut",
+      "description": "Przejedź 45 minut na rowerze",
+      "difficulty": 2,
+      "ageMin": 10,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Trening cardio",
+      "description": "Wykonaj 30-minutowy trening cardio",
+      "difficulty": 2,
+      "ageMin": 12,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Przygotuj 3 zdrowe posiłki",
+      "description": "Przygotuj i zjedz 3 zdrowe, zbilansowane posiłki",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Ogranicz kawę",
+      "description": "Ogranicz kawę do maksymalnie 2 filiżanek dziennie",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Spacer w lesie",
+      "description": "Wyjdź na minimum 30-minutowy spacer w lesie lub parku",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Trening funkcjonalny",
+      "description": "Wykonaj 40-minutowy trening funkcjonalny",
+      "difficulty": 2,
+      "ageMin": 14,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Bieg 5 km",
+      "description": "Przebiegnij 5 kilometrów",
+      "difficulty": 3,
+      "ageMin": 14,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Trening siłowy 60 min",
+      "description": "Wykonaj pełny trening siłowy trwający 60 minut",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Wspinaczka",
+      "description": "Wybierz się na wspinaczkę lub do ścianki wspinaczkowej",
+      "difficulty": 3,
+      "ageMin": 12,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Maraton spacerowy",
+      "description": "Przejdź minimum 15 000 kroków w ciągu dnia",
+      "difficulty": 3,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Trening interwałowy",
+      "description": "Wykonaj 45-minutowy trening interwałowy o wysokiej intensywności",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Dzień bez przetworzonej żywności",
+      "description": "Jedz tylko nieprzetworzoną, naturalną żywność przez cały dzień",
+      "difficulty": 3,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Bieg 10 km",
+      "description": "Przebiegnij 10 kilometrów",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Trening wytrzymałościowy",
+      "description": "Wykonaj 90-minutowy trening wytrzymałościowy",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 2,
+      "title": "Dzień detoksu",
+      "description": "Pij tylko wodę, herbaty ziołowe i zjedz lekkie, zdrowe posiłki",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przeczytaj artykuł",
+      "description": "Przeczytaj jeden ciekawy artykuł na temat, który Cię interesuje",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Obejrzyj film dokumentalny",
+      "description": "Obejrzyj film dokumentalny edukacyjny (min. 30 min)",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Naucz się jednego faktu",
+      "description": "Naucz się jednego nowego, interesującego faktu",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Zapisz 5 nowych słówek",
+      "description": "Zapisz i zapamiętaj 5 nowych słówek w języku obcym",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Rozwiąż krzyżówkę",
+      "description": "Rozwiąż krzyżówkę lub sudoku",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Posłuchaj podcastu edukacyjnego",
+      "description": "Posłuchaj minimum 20 minut podcastu edukacyjnego",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Zapisz 3 rzeczy, których się nauczyłeś",
+      "description": "Zapisz w notatniku 3 rzeczy, których się dzisiaj nauczyłeś",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Obejrzyj tutorial",
+      "description": "Obejrzyj tutorial na YouTube o czymś, czego chcesz się nauczyć",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przeczytaj 30 stron",
+      "description": "Przeczytaj minimum 30 stron książki",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Naucz się 20 słówek",
+      "description": "Zapamiętaj 20 nowych słówek w języku obcym",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Rozwiąż 5 zadań",
+      "description": "Rozwiąż 5 zadań logicznych lub matematycznych",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Obejrzyj wykład 60 min",
+      "description": "Obejrzyj wykład edukacyjny online trwający minimum 60 minut",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Zrób notatki z lektury",
+      "description": "Przeczytaj tekst i zrób szczegółowe notatki",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Naucz się nowej umiejętności",
+      "description": "Poświęć godzinę na naukę nowej umiejętności",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przeczytaj rozdział książki",
+      "description": "Przeczytaj pełny rozdział książki edukacyjnej",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Zapisz się na webinar",
+      "description": "Znajdź i zapisz się na darmowy webinar edukacyjny",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Stwórz mapę myśli",
+      "description": "Stwórz mapę myśli na temat, którego się uczysz",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przetłumacz tekst",
+      "description": "Przetłumacz krótki tekst na język obcy",
+      "difficulty": 2,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przeczytaj książkę naukową",
+      "description": "Przeczytaj minimum 50 stron książki naukowej",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Napisz esej",
+      "description": "Napisz krótki esej (500-800 słów) na wybrany temat",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Ukończ moduł kursu",
+      "description": "Ukończ pełny moduł kursu online",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przeczytaj 3 artykuły naukowe",
+      "description": "Przeczytaj i zrozum 3 artykuły naukowe z dziedziny, która Cię interesuje",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Naucz kogoś czegoś",
+      "description": "Naucz kogoś nowej umiejętności lub wiedzy",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Stwórz projekt edukacyjny",
+      "description": "Zacznij lub kontynuuj projekt edukacyjny (min. 2 godziny pracy)",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Zapisz się na kurs płatny",
+      "description": "Znajdź i zapisz się na płatny kurs online lub stacjonarny",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Przygotuj prezentację",
+      "description": "Przygotuj prezentację edukacyjną na wybrany temat",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 3,
+      "title": "Rozwiąż złożony problem",
+      "description": "Rozwiąż złożony problem logiczny lub matematyczny",
+      "difficulty": 3,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaktualizuj profil zawodowy",
+      "description": "Zaktualizuj swój profil na portalu zawodowym",
+      "difficulty": 1,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zrób listę zadań na jutro",
+      "description": "Zapisz listę zadań zawodowych na jutro",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Posprzątaj skrzynkę mailową",
+      "description": "Posortuj i posprzątaj swoją skrzynkę mailową",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zrób backup danych",
+      "description": "Zrób backup ważnych plików i dokumentów",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaktualizuj kalendarz",
+      "description": "Zaktualizuj swój kalendarz zawodowy",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Przeczytaj branżowe wiadomości",
+      "description": "Przeczytaj wiadomości z Twojej branży",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zorganizuj dokumenty",
+      "description": "Posortuj i zorganizuj swoje dokumenty zawodowe",
+      "difficulty": 1,
+      "ageMin": null,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaktualizuj portfolio",
+      "description": "Dodaj nowe projekty do swojego portfolio",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Napisz list motywacyjny",
+      "description": "Napisz lub zaktualizuj swój list motywacyjny",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Przygotuj się do rozmowy",
+      "description": "Przygotuj się do rozmowy kwalifikacyjnej lub spotkania",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zapisz się na wydarzenie branżowe",
+      "description": "Znajdź i zapisz się na wydarzenie branżowe lub konferencję",
+      "difficulty": 2,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaktualizuj umiejętności",
+      "description": "Zaktualizuj listę swoich umiejętności zawodowych",
+      "difficulty": 2,
+      "ageMin": 16,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Napisz post branżowy",
+      "description": "Napisz i opublikuj post branżowy na LinkedIn lub innym portalu",
+      "difficulty": 2,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zrób research rynku",
+      "description": "Przeprowadź research rynku w swojej branży",
+      "difficulty": 2,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaktualizuj referencje",
+      "description": "Zaktualizuj listę referencji zawodowych",
+      "difficulty": 2,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Stwórz plan rozwoju",
+      "description": "Stwórz plan rozwoju zawodowego na najbliższe 6 miesięcy",
+      "difficulty": 2,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Złóż aplikację o pracę",
+      "description": "Znajdź ofertę pracy i złóż aplikację",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zorganizuj spotkanie networkingowe",
+      "description": "Zorganizuj spotkanie networkingowe z 5+ osobami z branży",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaproponuj projekt",
+      "description": "Zaproponuj nowy projekt lub inicjatywę w pracy",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Przeprowadź prezentację",
+      "description": "Przygotuj i przeprowadź prezentację zawodową",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Załóż własny biznes",
+      "description": "Zrób pierwszy krok w kierunku założenia własnego biznesu",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zrealizuj duży projekt",
+      "description": "Zacznij lub kontynuuj realizację dużego projektu zawodowego",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zostań mentorem",
+      "description": "Zaoferuj się jako mentor dla kogoś w branży",
+      "difficulty": 3,
+      "ageMin": 22,
+      "ageMax": null,
+      "gender": null
+    },
+    {
+      "type": "normal",
+      "categoryId": 4,
+      "title": "Zaproponuj zmianę w firmie",
+      "description": "Zaproponuj konkretną zmianę lub ulepszenie w firmie",
+      "difficulty": 3,
+      "ageMin": 18,
+      "ageMax": null,
+      "gender": null
+    }
+  ]
+}
+
